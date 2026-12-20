@@ -1,0 +1,40 @@
+{
+    "name": "nhrrob/laravel-try-on",
+    "description": "Let shoppers try a garment on their own photo in a Laravel shop. Free: it runs in the browser and the photo never leaves the phone.",
+    "keywords": ["laravel", "try-on", "virtual try-on", "fashion", "ecommerce", "blade"],
+    "license": "MIT",
+    "type": "library",
+    "authors": [
+        {"name": "Nazmul Hasan Robin", "homepage": "https://nazmulrobin.com"}
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0|^13.0",
+        "illuminate/view": "^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.18",
+        "orchestra/testbench": "^9.0|^10.0|^11.0",
+        "phpunit/phpunit": "^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {"NHRRob\\TryOn\\": "src/"}
+    },
+    "autoload-dev": {
+        "psr-4": {"NHRRob\\TryOn\\Tests\\": "tests/"}
+    },
+    "extra": {
+        "laravel": {
+            "providers": ["NHRRob\\TryOn\\TryOnServiceProvider"]
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "lint": "pint --test"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
